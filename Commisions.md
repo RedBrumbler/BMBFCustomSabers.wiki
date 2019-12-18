@@ -4,7 +4,7 @@ Prices
 ------
 **Only quest beat saber version!** I do not make cosmetics for pc beat saber.
 
-Avatars are not possible for the quest beat saber version as the quest is not powerful enough to render a second view and the polygons an avatar would have
+Avatars are not possible for the quest beat saber version as the quest is not powerful enough to render a second view and the polygons an avatar would have.
 
 ### Saber - $10
 
