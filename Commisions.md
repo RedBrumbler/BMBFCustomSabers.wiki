@@ -23,7 +23,7 @@ Be aware that textures are not currently possible on the quest version of beat s
 
 **NoteBloqs** are also always just the main material.
 
-**Platforms** also only have 2 materials.
+**Platforms** also only have 2 materials, and are only the thing you stand on, not the entire stage!
 
 The **MenuTitle** is just a top and bottom image (blue and red).
 
