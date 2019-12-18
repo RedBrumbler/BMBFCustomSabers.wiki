@@ -21,9 +21,9 @@ PC model conversions are a special case, if you can provide me with the models f
 
 Be aware that textures are not currently possible on the quest version of beat saber, so **Sabers** are almost always just the 3 different types of material.
 
-**NoteBloqs** are also always just the main material.
+**NoteBloqs** are always just the main material.
 
-**Platforms** also only have 2 materials, and are **only** the thing you stand on, **not the entire stage!**
+**Platforms** only have 2 materials, and are **only** the thing you stand on, **not the entire stage!**
 
 The **MenuTitle** is just a top and bottom image (blue and red).
 
