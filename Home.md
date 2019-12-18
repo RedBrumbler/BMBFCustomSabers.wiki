@@ -1,1 +1,1 @@
-Welcome to the BMBFCustomSabers wiki!
+Click [here](https://github.com/RedBrumbler/BMBFCustomSabers/wiki/Commisions) for the comissions page
