@@ -16,6 +16,7 @@ Avatars are not possible for the quest beat saber version as the quest is not po
 
 ### Trail - $4
 
+----
 PC model conversions are a special case, if you can provide me with the models from the original creator with their consent that it can be converted, I'll give you a **25% discount**, provided I do not have to edit the model too much (have to split it manually)
 
 Be aware that textures are not currently possible on the quest version of beat saber, so **Sabers** are almost always just the 3 different types of material.
@@ -28,4 +29,5 @@ The **MenuTitle** is just a top and bottom image (blue and red).
 
 And lastly a **Trail** is generally best made with a grayscale image, but can be made with a fully RGB image although that will make the image used tinted in the color of your sabers (so if you have a red saber the image will be tinted red)
 
+----
 I accept payment through paypal, [click here](https://paypal.me/RedBrumblerOfficial?locale.x=nl_NL) to be taken there. Contact me on **discord @RedBrumbler#6295** so we can discuss the comission, make sure you already have a general idea of what you want! I take **50% upfront** and the rest after completion.
