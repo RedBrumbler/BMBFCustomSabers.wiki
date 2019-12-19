@@ -6,6 +6,8 @@
 
 **CoEdited by Yuuki#0802**
 
+![my logo](https://raw.githubusercontent.com/RedBrumbler/BMBFCustomSabers/master/Guidefiles/RedBrumblerBanner.png)
+
 #### These platforms are not the custom stages! this is just the platform you are standing on when playing! keep that in mind
 
 [Click here to go back to home](https://github.com/RedBrumbler/BMBFCustomSabers/wiki)
