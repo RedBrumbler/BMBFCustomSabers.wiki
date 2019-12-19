@@ -1,5 +1,3 @@
-RedBrumblers BMBF Asset Mod Wiki
-======
 Hello! it seems you have found my wiki on all the things I do with assets! I have decided to use the wiki instead of the files I had in the repo for easy access and to seperate some of the info into more logical categories. 
 
 If you are updating an asset mod for a new version of beat saber, I recommend checking out [Latest Beat Saber Changes](https://github.com/RedBrumbler/BMBFCustomSabers/wiki/Latest-Beat-Saber-Changes) as that should have the latest information.
