@@ -233,4 +233,6 @@ I also support adding your sabers to the repository here!
 
 **Please test your mods before submitting. Make sure they have correct JSON formatting and appear correctly on the BMBF mod screen.**
 
+
+[Click here to go back to home](https://github.com/RedBrumbler/BMBFCustomSabers/wiki)
 <!---**These guides are RedBrumbler's guides**--->
