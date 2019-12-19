@@ -1,4 +1,4 @@
-[Main Wiki Page](https://github.com/RedBrumbler/BMBFCustomSabers/wiki)
+[Main Wiki Page](https://github.com/RedBrumbler/BMBFCustomSabers/wiki/RedBrumblers-Asset-Mod-Guide-Wiki)
 
 [Saber Guide](https://github.com/RedBrumbler/BMBFCustomSabers/wiki/Saber-Guide)
 
