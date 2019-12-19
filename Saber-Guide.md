@@ -6,6 +6,8 @@
 
 **CoEdited by Yuuki#0802**
 
+![my logo](https://raw.githubusercontent.com/RedBrumbler/BMBFCustomSabers/master/Guidefiles/RedBrumblerBanner.png)
+
 ### if anything does not work be sure to tell me on discord (read the disclaimer as well)
 
 #### DISCLAIMER: Making custom sabers / getting custom sabers to work may require you to reset your assets (thus making you sort your songs again) multiple times, so losing all your song data is not uncommon, I am not responsible for you needing to reset your assets so don't complain about it to me
