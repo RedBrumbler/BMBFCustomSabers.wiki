@@ -6,6 +6,8 @@
 
 **CoEdited by Yuuki#0802**
 
+![my logo](https://raw.githubusercontent.com/RedBrumbler/BMBFCustomSabers/master/Guidefiles/RedBrumblerBanner.png)
+
 [click here to go back to home](https://github.com/RedBrumbler/BMBFCustomSabers/wiki)
 
 you'll have to start by making an account here:
