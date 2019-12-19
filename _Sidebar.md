@@ -1,3 +1,5 @@
+[Home](https://github.com/RedBrumbler/BMBFCustomSabers/wiki)
+
 [Saber Guide](https://github.com/RedBrumbler/BMBFCustomSabers/wiki/Saber-Guide)
 
 [Beat Saber Logo Guide](https://github.com/RedBrumbler/BMBFCustomSabers/wiki/Beat-Saber-Logo-Guide)
