@@ -20,10 +20,11 @@ Avatars are not possible for the quest beat saber version as the quest is not po
 
 ### Trail - $4
 
+### Cosmetics that will remain **completely** personal (no public release) will cost you $2 more, because I would rather release all the cosmetics for everyone to use.
+
+
 ----
 PC model conversions are a special case, if you can provide me with the models from the original creator with their consent that it can be converted, I'll give you a **25% discount**, provided I do not have to edit the model too much (have to split it manually, or need to combine too many small models into 1)
-
-Cosmetics that will remain **completely** personal (no public release) will cost you $2 more, because I would rather release all the cosmetics for everyone to use.
 
 Be aware that textures are not currently possible on the quest version of beat saber, so **Sabers** are almost always just the 3 different types of material.
 
