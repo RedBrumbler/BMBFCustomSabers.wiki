@@ -2,6 +2,8 @@ Hello! it seems you have found my wiki on all the things I do with assets! I hav
 
 If you are updating an asset mod for a new version of beat saber, I recommend checking out [Latest Beat Saber Changes](https://github.com/RedBrumbler/BMBFCustomSabers/wiki/Latest-Beat-Saber-Changes) as that should have the latest information.
 
+![my logo](https://raw.githubusercontent.com/RedBrumbler/BMBFCustomSabers/master/Guidefiles/RedBrumblerBanner.png)
+
 Asset Mod Guides
 ======
 If you are here to make a Saber go to the [Saber Guide](https://github.com/RedBrumbler/BMBFCustomSabers/wiki/Saber-Guide), it's basically what is in the main readme of my repository but formatted a bit differently and a lot of the preamble has been taken out, it is now just the guide and its required programs.
