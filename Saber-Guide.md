@@ -10,6 +10,8 @@
 
 #### DISCLAIMER: Making custom sabers / getting custom sabers to work may require you to reset your assets (thus making you sort your songs again) multiple times, so losing all your song data is not uncommon, I am not responsible for you needing to reset your assets so don't complain about it to me
 
+[Click here to go back to home](https://github.com/RedBrumbler/BMBFCustomSabers/wiki)
+
 # Table of Contents
 
 1. [Useful Links](#useful-links)
@@ -233,6 +235,6 @@ I also support adding your sabers to the repository here!
 
 **Please test your mods before submitting. Make sure they have correct JSON formatting and appear correctly on the BMBF mod screen.**
 
-
 [Click here to go back to home](https://github.com/RedBrumbler/BMBFCustomSabers/wiki)
+
 <!---**These guides are RedBrumbler's guides**--->
