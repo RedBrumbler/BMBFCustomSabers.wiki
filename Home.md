@@ -10,5 +10,10 @@ If you are here to make a Saber go to the [Saber Guide](https://github.com/RedBr
 
 If you are here to make a Note mod, I have to disappoint you, I do not yet have a guide for that specifically. I do have guide files for it in my repository which can be downloaded by clicking [here](https://github.com/RedBrumbler/BMBFCustomSabers/raw/master/Guidefiles/Guide%20files%20Note.zip). This will download a zip file containing a 3D model of a example note with the correct sizing. For getting it into a mod it's enough to essentially follow the Saber guide as the process of getting the 3D model into the game is almost the same, just be aware you need to name the .dat file `CubeNoteSmoothHD.dat`.
 
+If you are here to make a MenuTitle mod, go to the [Beat Saber Logo Guide](https://github.com/RedBrumbler/BMBFCustomSabers/wiki/Beat-Saber-Logo-Guide)
+
+If you are here to make a Trail mod, I have to dissapoint you, I do not yet have a guide for that specifically. I do not have guide files for it either, but generally you need to make a 128 x 128 pixel image in grayscale, and you can get it into the game by following the MenuTitle guide.
+
+If you are here to make a HitSound mod, I do not have a Guide for that yet either.
 
 Click [here](https://github.com/RedBrumbler/BMBFCustomSabers/wiki/Commisions) for the comissions page
