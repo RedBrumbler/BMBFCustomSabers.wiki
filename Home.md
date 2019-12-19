@@ -12,6 +12,10 @@ If you are here to make a Note mod, I have to disappoint you, I do not yet have 
 
 If you are here to make a MenuTitle mod, go to the [Beat Saber Logo Guide](https://github.com/RedBrumbler/BMBFCustomSabers/wiki/Beat-Saber-Logo-Guide)
 
-If you are here to make a Trail mod, I have to dissapoint you, I do not yet have a guide for that specifically. I do not have guide files for it either, but generally you need to make a 128 x 128 pixel image in grayscale, and you can get it into the game by following the MenuTitle guide.
+If you are here to make a Trail mod, I have to dissapoint you, I do not yet have a guide for that specifically. I do not have guide files for it either, but generally you need to make a 128 x 128 pixel image in grayscale, and you can get it into the game by following the [Beat Saber Logo Guide](https://github.com/RedBrumbler/BMBFCustomSabers/wiki/Beat-Saber-Logo-Guide).
 
 If you are here to make a HitSound mod, I do not have a Guide for that yet either.
+
+If you are here to make a Platform mod, go to the [Platform Guide](https://github.com/RedBrumbler/BMBFCustomSabers/wiki/Platform-Guide), Platforms on Quest are just the small rectangle you are standing on, not the entire stage!
+
+I have a guide on how to add your mods to SideQuest. It can be found at the [Add Your Mod To SideQuest](https://github.com/RedBrumbler/BMBFCustomSabers/wiki/Add-Your-Mod-To-SideQuest) page.
