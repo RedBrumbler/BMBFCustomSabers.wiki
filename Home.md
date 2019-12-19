@@ -15,7 +15,3 @@ If you are here to make a MenuTitle mod, go to the [Beat Saber Logo Guide](https
 If you are here to make a Trail mod, I have to dissapoint you, I do not yet have a guide for that specifically. I do not have guide files for it either, but generally you need to make a 128 x 128 pixel image in grayscale, and you can get it into the game by following the MenuTitle guide.
 
 If you are here to make a HitSound mod, I do not have a Guide for that yet either.
-
-Comisions
-------
-That's right! I am looking to do comissions and this is the place where the info on that can be found. I know the guide wiki is maybe not the best place to put it, but it does belong with other work I have done so I am putting it on here. Click [here](https://github.com/RedBrumbler/BMBFCustomSabers/wiki/Commisions) to get taken to the comissions page, and find all the information on that.
