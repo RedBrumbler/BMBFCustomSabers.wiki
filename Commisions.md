@@ -2,6 +2,8 @@
 
 Welcome to the comissions page, I will be using this to run my comissions as that way I can easily explain it all and at the same time it's in an easy-to-reach place. So to start, you probably did not know yet that I will be accepting commisions going forward. I would like to do them to earn some money and at the same time provide a way for the community to get the sabers or other cosmetics they want.
 
+![my logo](https://raw.githubusercontent.com/RedBrumbler/BMBFCustomSabers/master/Guidefiles/RedBrumblerBanner.png)
+
 Prices
 ------
 **Only quest beat saber version!** I do not make cosmetics for pc beat saber.
