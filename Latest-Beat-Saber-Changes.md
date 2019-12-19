@@ -1,3 +1,5 @@
+[Click here to go back to home](https://github.com/RedBrumbler/BMBFCustomSabers/wiki)
+
 Beat Saber 1.6
 ------
 With the new Beat Saber update some changes have to happen to mods to make them work again,. if you made any of them with my guide files you'll find the updated guide files in the repo where they have always been! I hope to see the mods be updated soon!
@@ -45,3 +47,5 @@ they are:
 "{{Platform}}"
 
 using these instead of "sharedassetsxx.assets" yields the same result, so this can be used as well!
+
+[Click here to go back to home](https://github.com/RedBrumbler/BMBFCustomSabers/wiki)
