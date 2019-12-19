@@ -1,5 +1,9 @@
 [Main Wiki Page](https://github.com/RedBrumbler/BMBFCustomSabers/wiki/RedBrumblers-Asset-Mod-Guide-Wiki)
 
+[Useful Links](https://github.com/RedBrumbler/BMBFCustomSabers/wiki/Useful-Links)
+
+[Latest Beat Saber Changes](https://github.com/RedBrumbler/BMBFCustomSabers/wiki/Latest-Beat-Saber-Changes)
+
 [Saber Guide](https://github.com/RedBrumbler/BMBFCustomSabers/wiki/Saber-Guide)
 
 [Beat Saber Logo Guide](https://github.com/RedBrumbler/BMBFCustomSabers/wiki/Beat-Saber-Logo-Guide)
