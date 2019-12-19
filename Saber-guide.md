@@ -66,23 +66,6 @@ using these instead of "sharedassetsxx.assets" yields the same result, so this c
 4. [Converting Your Objects to a Mod](#converting-your-objects-to-a-mod)
 5. [Add Your Sabers to the Repo](#add-your-sabers-to-the-repo)
 
-# Other guides by me:
-
- - [Custom menu text](https://github.com/RedBrumbler/BMBFCustomSabers/blob/master/BeatSaberLogoGuide.md) (The neon sign that says 'beat saber' by default in the main menu)
- - [Custom platforms](https://github.com/RedBrumbler/BMBFCustomSabers/blob/master/PlatformGuide.md) (The thing you are standing on, not the entire stage)
- - [Adding your mods to Sidequest](https://github.com/RedBrumbler/BMBFCustomSabers/blob/master/AddmodtoSQ.md)
-
-# Useful Links
-
-- [BMBF](nothing here yet)
-- [Sidequest Discord](https://discord.me/sidequestvr)
-- [Beat Saber Modding Group Discord (BSMG)](https://discord.gg/beatsabermods)
-- [Fusion360](https://www.autodesk.com/products/fusion-360/students-teachers-educators)
-- [Blender](https://www.blender.org/)
-- [Custom Sabers](https://github.com/RedBrumbler/BMBFCustomSabers/tree/master/Sabers)
-- [Custom Blocks/Notes](https://github.com/RedBrumbler/BMBFCustomSabers/tree/master/NoteCubes)
-- [Other Asset Mods](https://github.com/RedBrumbler/BMBFCustomSabers/tree/master/MiscAssetMods)
-
 # Required Programs and Files for Making a Saber:
 
 - Unity version [2018.3.10f1](https://unity3d.com/get-unity/download?thank-you=update&download_nid=61246&os=Win)(any lower or higher and BeatSaber will crash)
