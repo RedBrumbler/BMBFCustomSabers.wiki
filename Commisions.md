@@ -38,3 +38,9 @@ And lastly a **Trail** is generally best made with a grayscale image, but can be
 
 ----
 I accept payment through paypal, [click here](https://paypal.me/RedBrumblerOfficial?locale.x=nl_NL) to be taken there. Contact me on **discord @RedBrumbler#6295** so we can discuss the comission, make sure you already have a general idea of what you want! I take **50% upfront** and the rest after completion.
+
+Previous Work
+======
+
+This is the only saber I have ever done for money currently, it was a patreon reward for someone.
+![RoseQuartzSaber](https://raw.githubusercontent.com/RedBrumbler/BMBFCustomSabers/master/Sabers/Redbrumbler's%20sabers/SaberImages(Look%20here%20to%20see%20what%20they%20look%20like)/RoseQuartzSaber.jpg)
