@@ -56,139 +56,124 @@ You should then get this for file names:
 
 ![filenames](https://raw.githubusercontent.com/RedBrumbler/BMBFCustomSabers/master/Guidefiles/GuideFiles%20SoundMod/5%20good%20filenames.PNG)
 
-Converting Your Objects to a Mod:
-====== 
-After getting your .obj files, you’ll be able to make them into a mod compatible with Beat Saber for Quest
+**Just to make sure it will sound right, try to get the GoodHit sound to have about 0.2 seconds of silence before the actual sound**
 
-You’ll start by installing unity version 2018.3.10f1 and opening the unity project that you have downloaded (see required files). It might say you opened it with the wrong unity version but that is okay since it should port over fine since we’re only using the project for reference and to make sure that the sabers are the correct size.
+# Convert to text dump
 
+Next you want to drag your sound files into unity (Make a new project), and make sure they are also in your scene.
 
-Open the unity project by double clicking on sabers.unity
+![Drag into unity](https://raw.githubusercontent.com/RedBrumbler/BMBFCustomSabers/master/Guidefiles/GuideFiles%20SoundMod/6%20Drag%20into%20unity.PNG)
 
-![alt text](https://github.com/RedBrumbler/BMBFCustomSabers/blob/master/Guidefiles/modfiles1.png)
+![Drag into scene](https://raw.githubusercontent.com/RedBrumbler/BMBFCustomSabers/master/Guidefiles/GuideFiles%20SoundMod/6.5%20Drag%20into%20scene.PNG)
 
-Move in the separate .obj files
+Now you can use the key combination `CTRL + SHIFT + B` to build your scene, make sure it's on pc, max & Linux and then click build. After this a window will pop up where you can select where you want to save your build.
 
-![alt text](https://github.com/RedBrumbler/BMBFCustomSabers/blob/master/Guidefiles/modfiles2.png)
+![build and save](https://raw.githubusercontent.com/RedBrumbler/BMBFCustomSabers/master/Guidefiles/GuideFiles%20SoundMod/7%20ctrl%20shift%20B%20build%20and%20choose%20folder.PNG)
 
-To check if they are oriented correctly, move them into the left field
+Now that you have built the project, you want to make a text dump of the sounds. to do this, open UABE and go to file -> open, and open sharedassets0.assets from your build folder.
 
-![alt text](https://github.com/RedBrumbler/BMBFCustomSabers/blob/master/Guidefiles/modfilesmissing.png)
+![open uabe, open file](https://raw.githubusercontent.com/RedBrumbler/BMBFCustomSabers/master/Guidefiles/GuideFiles%20SoundMod/8%20open%20uabe%20file%20open.PNG)
 
-If you look at the sword, it should be facing down, and what you want to be the upside to be in Beat Saber should be pointing in the direction of the sabers which are there, and the handle should be sticking up somewhat on top of them (just like in the image)
+![Open sharedassets0.assets](https://raw.githubusercontent.com/RedBrumbler/BMBFCustomSabers/master/Guidefiles/GuideFiles%20SoundMod/9%20open%20sharedassets.PNG)
 
-If the orientation is not correct you need to go back to your model software and change the placement and orientation of your models in there, and then save them and get them in unity again. DELETE THE OLD MODELS FROM UNITY, THEY’LL ONLY MAKE THE NEXT STEP HARDER (if orientation is correct, of course, don't delete the models)
+now that you have opened the file, select your sounds from the list on the left, and click on export dump, and save it with a recognizable name.
 
-Raw Unity Mesh Files
-------
-Now that your orientation is right it’s time to convert them into raw unity mesh files. To start off with that, you’ll need to build the scene, press Ctrl + shift + b to open build settings, and build the scene for windows, mac and linux
+![make textdump and save](https://raw.githubusercontent.com/RedBrumbler/BMBFCustomSabers/master/Guidefiles/GuideFiles%20SoundMod/10%20make%20textdump%20of%20all%20three.PNG)
 
-![alt text](https://github.com/RedBrumbler/BMBFCustomSabers/blob/master/Guidefiles/modfiles3.png)
+# Edit text dump
 
-Let it build in a folder of your choice (I would create a new folder called "Build") and open UABE
+now these steps are done for each type of sound:
 
-![alt text](https://github.com/RedBrumbler/BMBFCustomSabers/blob/master/Guidefiles/modfilesmissing2.png)
+first you want to right click on the sound file, and look for the size on disk
 
-Once in UABE, go to file -> open and navigate to the folder you built the scene in.
+![right click properties](https://raw.githubusercontent.com/RedBrumbler/BMBFCustomSabers/master/Guidefiles/GuideFiles%20SoundMod/11%20Right%20Click%20properties.PNG)
 
-Inside the build folder should be a folder called customSabers_data, go into that folder and open sharedassets0.assets with UABE
+![size on disk](https://github.com/RedBrumbler/BMBFCustomSabers/blob/master/Guidefiles/GuideFiles%20SoundMod/12%20size%20on%20disk.PNG)
 
-![alt text](https://github.com/RedBrumbler/BMBFCustomSabers/blob/master/Guidefiles/modfiles4.png)
+now that you know your Size on Disk, you can open the corresponding sound's text dump, and edit the values in there.
 
-You’ll get this screen, and your models will have a name, to know which is which you can look at the sizes, for example the size of the handle was the largest, so we know that the largest file here is the handle mesh. Looking at the sizes before you make the raw files and after can help you identify them. To get the raw unity mesh data you click on export Raw.
+For m_channels you want to set it to `1`, the length should remain the same. m_Source should be changes to be `../Mods/MODID/Sound.ogg`, where MODID is the mod id of your mod (for me here it is OSUSoundsV1), and sound.ogg is the name of the file of your sound (for me here it is BadHit.ogg). lastly m_Offset should be 0, m_Size should be the size on disk you found earlier, and m_CompressionFormat should be 0.
 
-*Remember earlier: we named each object based on the material we wanted them to have. This is important now as well:*
+![edit textdump](https://raw.githubusercontent.com/RedBrumbler/BMBFCustomSabers/master/Guidefiles/GuideFiles%20SoundMod/13%20channels%20to%201%2C%20lenght%20important%2C%20source%20important%2C%20size%20correct%2C%20compression%20to%200.PNG)
 
-`Blade.obj` should become `SaberBlade.dat`.
+# making the .dat files
 
-`Handle.obj` should become `SaberHandle.dat`.
+Now that you have edited your text dump(s), you want to import them back into the .assets file I have provided in the guide files zip (it may look different from the provided image, but don't mind that). after importing you can click ok and then save the assets file.
 
-*`GlowingEdges.obj` should become `SaberGlowingEdges.dat`*
+![Import text dump](https://github.com/RedBrumbler/BMBFCustomSabers/blob/master/Guidefiles/GuideFiles%20SoundMod/14%20Import%20textdump.PNG)
 
-![alt text](https://github.com/RedBrumbler/BMBFCustomSabers/blob/master/Guidefiles/modfiles5.png)
+![save assets file](https://raw.githubusercontent.com/RedBrumbler/BMBFCustomSabers/master/Guidefiles/GuideFiles%20SoundMod/15%20ok%20-%20save%20changes.PNG)
 
-Put these files in a new folder that is the name of your saber (we will be converting this folder to .zip for easy uploading later)
+You then want to name the assets file to something recognizable, I named it whatever.
 
-![alt text](https://github.com/RedBrumbler/BMBFCustomSabers/blob/master/Guidefiles/modfiles6.png)
+![save as whatever](https://github.com/RedBrumbler/BMBFCustomSabers/blob/master/Guidefiles/GuideFiles%20SoundMod/16%20save%20as%20whatever.PNG)
 
-Now to make the actual mod, if you haven’t already download the [Guide Files.zip](https://github.com/RedBrumbler/BMBFCustomSabers/raw/master/Guidefiles/Guidefiles.zip) and open the bmbfmod.json in a text editor (would not recommend regular notepad, something like notepad++ works way better)
+Open this file back up again, and find your sound in the list, and click on Export Raw.
 
+![Export as .dat](https://raw.githubusercontent.com/RedBrumbler/BMBFCustomSabers/master/Guidefiles/GuideFiles%20SoundMod/17%20export%20as%20.dat.png)
 
+# Bundle it together for a mod
 
-### Taking a Picture of Your Saber
-
-#### A new update to Beaton (0.9.8) Brought us the possibility of adding cover images to our mods, it doesn't matter too much what the image is (make it recognizable! for sabers I recommend using a picture of the saber, look at my saber pictures/mod Cover images for a way to do this!) just make sure the image is 150 (w) x 200 (h) and is named "Cover.png" that way it will show up in BMBF
-
-Before starting, you will need to zip your saber up and drag it onto BMBF's Upload screen. Make sure your saber is installed.
-
-1. Start Beat Saber (not through BMBF as this will cause the Quest's screencapture capabilities to not work)
-2. Head to the tutorial
-3. Go back to the Quest home screen and click "Sharing" at the bottom
-4. Click record or capture image
-5. **If you want to capture image:** Hold your left saber diagonally across your left eye (close your right eye if necessary)
-6. **If you want to record:** Hold your saber diagonally and stop the recording. 
-7. Plug your Quest up to your PC
-8. Open SideQuest
-9. Go to the "Files" tab
-10. Head to the Oculus -> Screenshots folder
-11. Export to your saber's folder
-12. If you recorded a video, export the video to a location on your pc, open the video and find a good spot to take a screen shot. Save the screenshot in your saber's folder
-
-At the top of the json you’ll see this info, now all you have to do is input your own info in there and name things correctly.
-I recommend to only change the id, name, author, description and version numbers
+Now that you have your raw .dat files you are ready to bundle it into a mod! get the bmbfmod.json from the guide files zip and edit it, this is what it should be:
 
 ```
 "id": "ModID",
   "name": "Mod name",
   "author": "YourName",
   "description": ["Mod Description"],
-  "gameVersion": "1.1.0",
-  "version": "1.0.0.0",
+  "gameVersion": "1.6.0",
+  "version": "1.0.0.",
   "platform": "Quest",
-  "category": "Saber",
+  "category": "Other",
   "coverImageFilename": "Cover.png",
   "components":
 ```
 
-for my sword I changed it to this:
+for my mod I changed it to this:
 
 ```
 "id": "ConnieSwordV1", --Unique mod ID, this makes sure that when you release an update it won't install the mod again, but overwrite the old one
-  "name": "Connie's Sword V1", --The name displayed within BMBF
+  "name": "OSU game sounds V1", --The name displayed within BMBF
   "author": "RedBrumbler", --Your name here, so people know who made that saber
-  "description": ["Connie's sword Bismuth made for her from the Cartoon Network Show 'Steven Universe'"], --description, can be used to credit others whose work you worked off of, or a great place to make meta jokes
-  "gameVersion": "1.1.0",
-  "version": "1.0.1.0", --Version of the mod, I reccommend to bump the last number up for small changes, but for larger redesigns use the second number
+  "description": ["Play with an inferior game's gamesounds"], --description, can be used to credit others whose work you worked off of, or a great place to make meta jokes
+  "gameVersion": "1.6.0",
+  "version": "1.0.0", --Version of the mod, I reccommend to bump the last number up for small changes, but for larger redesigns use the second number
   "platform": "Quest",
-  "category": "Saber",
+  "category": "Other",
   "coverImageFilename": "Cover.png", --it's easier to just name the cover image to Cover.png than to keep editing this one IMO -Redbrumbler
   "components":
 ```
 
+Special cases for json edits
+------
 
+You may just want to make a hitsound mod, you can do that with this guide as well! just edit the json and take out the entries for stepnumbers 21, 22, 23, 24 and 25 (take out the entire thing, not just the stepnumber itself!) for the InstallAction and UninstallAction and you should be left with just a hitsound mod, this also means you do not need to make the other sounds into mod files.
 
-Now that you have all your files ready you can bundle them into a zip file (winrar or 7zip work fine for this) make sure your zip file contains:
-- bmbfmod.json
-- SaberBlade.dat
-- SaberHandle.dat
-- SaberGlowingEdges.dat
-- Cover.png
+this also goes for if you want to make just a menu sound mod, then you can remove stepnumbers 1-24 and be done, and of course if you want to make just a miss sound mod, you can remove stepnumbers 1-20 and 25!
+
+mixing and matching is also possible! just make sure to test your mods before you go and upload them somewhere.
+
+Now that everything is ready you can zip it up! make sure that for each .dat file the sound file is included in the .zip file!
+
+select them all and make the zip file.
 
 #### A .rar file won't work! It has to be .zip!
 
+![add to zip](https://raw.githubusercontent.com/RedBrumbler/BMBFCustomSabers/master/Guidefiles/GuideFiles%20SoundMod/18%20Add%20to%20zip.PNG)
+
 Now you should be ready to upload to BMBF!
 
-![alt text](https://github.com/RedBrumbler/BMBFCustomSabers/blob/master/Guidefiles/modfiles9.png)
+![alt text](https://raw.githubusercontent.com/RedBrumbler/BMBFCustomSabers/master/Guidefiles/GuideFiles%20SoundMod/19%20and%20Upload!.PNG)
 
-If you get "invalid mod", you likely are missing an argument in the info part I just listed, make sure all of it is there!
+If you get "invalid mod", you likely are missing an argument in the info part I just listed, make sure all of it is there! another possibility is that a file is missing.
 
-If it doesn’t work you might have to reset your assets (will lose all loaded songs, be careful!) but pressing reload songs will load back most of them, if it says invalid mod file you might miss some files or made an incomplete json
+If it doesn’t work you might have to reset your assets (will lose all loaded songs, be careful!) but pressing reload songs will load back most of them but lose playlists, if it says invalid mod file you might miss some files or made an incomplete json
 
-If sabers (even confirmed working ones) don't show up at all then you might even need to completely reinstall beat saber
+If you are testing and it does not make any sound you probably messed something up when editing the text dump of the mod.
 
-# Add Your Sabers to the Repo
+# Add Your mods to the Repo
 
-I also support adding your sabers to the repository here!
+I also support adding your mods to the repository here!
 (explanation adapted from @Yuuki#0802 from BSMG, and by that I mean mostly blatantly copied)
 
 1. Make a Github account if you haven't already
@@ -198,15 +183,15 @@ I also support adding your sabers to the repository here!
 5. Go to Github Desktop: File -> Clone repository -> URL and paste the link, then click clone (keep note of the local path you put the repo in)
 6. Head to where you saved the repo in your file explorer (C:\User\GitHub\BMBFCustomSabers)
 7. Go to the "Sabers" folder.
-8. Create a new folder for your sabers (ex. "LaBandit915's sabers")
+8. Create a new folder for your mod (ex. "LaBandit915's Soundmods")
 9. Drag your zip file in this folder
 10. Head back to Github desktop
-11. Add a summary for your commit at the bottom left (ex. "Added {saberName} by LaBandit915")
+11. Add a summary for your commit at the bottom left (ex. "Added {modName} by LaBandit915")
 12. Press commit
 13. Press push
 14. Go back to your forked repo and press "Create pull request" and submit!
 
-***Once I or Yuuki accepts your pull request your saber will be added here!***
+***Once I or Yuuki accepts your pull request your mod will be added here!***
 
 **Please test your mods before submitting. Make sure they have correct JSON formatting and appear correctly on the BMBF mod screen.**
 
