@@ -1,6 +1,6 @@
 <!---**These guides are RedBrumbler's guides**--->
 
-# Guide to Making A sound mod for BMBF (WIP, not done)
+# Guide to Making A sound mod for BMBF
 
 ### @RedBrumbler#6295 ‘s (or u/RedBrumbler) Guide to making A sound mod for the BMBF Asset replacement mod
 
