@@ -4,8 +4,6 @@
 
 ### @RedBrumbler#6295 ‘s (or u/RedBrumbler) Guide to making A sound mod for the BMBF Asset replacement mod
 
-**CoEdited by Yuuki#0802**
-
 ![my logo](https://raw.githubusercontent.com/RedBrumbler/BMBFCustomSabers/master/Guidefiles/RedBrumblerBanner.png)
 
 ### if anything does not work be sure to tell me on discord (read the disclaimer as well)
@@ -174,7 +172,7 @@ I also support adding your mods to the repository here!
 4. Go to your forked repo (so, yourname/BMBFCustomSabers) and click "Clone or Download", Copy that link
 5. Go to Github Desktop: File -> Clone repository -> URL and paste the link, then click clone (keep note of the local path you put the repo in)
 6. Head to where you saved the repo in your file explorer (C:\User\GitHub\BMBFCustomSabers)
-7. Go to the "Sabers" folder.
+7. Go to the "HitSoundMods" folder for hitsounds, and "SoundMods" folder for other sound mods.
 8. Create a new folder for your mod (ex. "LaBandit915's Soundmods")
 9. Drag your zip file in this folder
 10. Head back to Github desktop
