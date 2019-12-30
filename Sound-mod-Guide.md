@@ -14,21 +14,13 @@
 
 [Click here to go back to home](https://github.com/RedBrumbler/BMBFCustomSabers/wiki)
 
-# Table of Contents
-
-1. [Useful Links](#useful-links)
-2. [Required Programs/Files](#required-programs-and-files-for-making-a-Sound-Mod)
-3. [Get Your Saber Model](#get-your-saber-model)
-4. [Converting Your Objects to a Mod](#converting-your-objects-to-a-mod)
-5. [Add Your Sabers to the Repo](#add-your-sabers-to-the-repo)
-
 # Required Programs and Files for Making a Sound Mod:
 
 - Unity version [2018.3.10f1](https://unity3d.com/get-unity/download?thank-you=update&download_nid=61246&os=Win)(any lower or higher and BeatSaber will crash)
 - [audacity](https://www.audacityteam.org/)
 - UnityAssetBundleExtractor [(UABE)](https://mega.nz/#!ScgiWYRJ!5b_9g2B4eOZaAA3JAV2htVRamNYuxQLrWyMbSXv-k1o)
   *NOT my program, be careful when downloading programs from the internet!* Source: [here](https://7daystodie.com/forums/showthread.php?22675-Unity-Assets-Bundle-Extractor)
-- The prepared bmbfmod.json
+- The [Sound Mod Guide files zip](https://github.com/RedBrumbler/BMBFCustomSabers/raw/master/Guidefiles/GuideFiles%20SoundMod/Sound%20Mod%20Guide%20Files.zip)
 
 # Get Your Sound
 
