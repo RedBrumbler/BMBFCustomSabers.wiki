@@ -10,4 +10,6 @@
 
 [Platform Guide](https://github.com/RedBrumbler/BMBFCustomSabers/wiki/Platform-Guide)
 
+[Sound Mod Guide](https://github.com/RedBrumbler/BMBFCustomSabers/wiki/Sound-mod-Guide)
+
 [Add Your Mod To SideQuest](https://github.com/RedBrumbler/BMBFCustomSabers/wiki/Add-Your-Mod-To-SideQuest)
