@@ -124,7 +124,7 @@ Now that you have your raw .dat files you are ready to bundle it into a mod! get
 for my mod I changed it to this:
 
 ```
-"id": "ConnieSwordV1", --Unique mod ID, this makes sure that when you release an update it won't install the mod again, but overwrite the old one
+"id": "OSUSoundsV1", --Unique mod ID, this makes sure that when you release an update it won't install the mod again, but overwrite the old one
   "name": "OSU game sounds V1", --The name displayed within BMBF
   "author": "RedBrumbler", --Your name here, so people know who made that saber
   "description": ["Play with an inferior game's gamesounds"], --description, can be used to credit others whose work you worked off of, or a great place to make meta jokes
