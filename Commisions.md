@@ -10,6 +10,8 @@ Prices
 
 Avatars are not possible for the quest beat saber version as the quest is not powerful enough to render a second view and the polygons an avatar would have.
 
+Prices are in USD
+
 ### Saber - $10
 
 ### NoteBloq - $8
