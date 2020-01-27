@@ -16,7 +16,9 @@ Prices are in USD
 
 ### NoteBloq - $8
 
-### ~~Platform - $8~~ Unfortunately platforms on quest have broken
+### ~~Platform - $8~~ 
+
+Unfortunately platforms on quest have broken :(
 
 ### MenuTitle - $5
 
@@ -32,7 +34,7 @@ Be aware that textures are not currently possible on the quest version of beat s
 
 **NoteBloqs** are always just the main material.
 
-**Platforms** only have 2 materials, and are **only** the thing you stand on, **not the entire stage!**
+~~**Platforms** only have 2 materials, and are **only** the thing you stand on, **not the entire stage!**~~
 
 The **MenuTitle** is just a top and bottom image (blue and red).
 
