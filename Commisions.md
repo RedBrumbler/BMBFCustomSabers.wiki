@@ -16,7 +16,7 @@ Prices are in USD
 
 ### NoteBloq - $8
 
-### Platform - $8
+### ~~Platform - $8~~ Unfortunately platforms on quest have broken
 
 ### MenuTitle - $5
 
