@@ -44,5 +44,8 @@ I accept payment through paypal, [click here](https://paypal.me/RedBrumblerOffic
 Previous Work
 ======
 
-This is the only saber I have ever done for money currently, it was a patreon reward for someone.
+This saber was a patreon reward for someone:
 ![RoseQuartzSaber](https://raw.githubusercontent.com/RedBrumbler/BMBFCustomSabers/master/Sabers/Redbrumbler's%20sabers/SaberImages(Look%20here%20to%20see%20what%20they%20look%20like)/RoseQuartzSaber.jpg)
+
+And this was the first commission I've done through this page, it's a lego brick bloq:
+![LegoBrickBloq](https://raw.githubusercontent.com/RedBrumbler/BMBFCustomSabers/master/NoteCubes/RedBrumbler's%20NoteCubes/LegoBrickBloq.png)
