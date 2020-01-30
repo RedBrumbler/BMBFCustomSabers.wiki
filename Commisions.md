@@ -24,7 +24,9 @@ Unfortunately platforms on quest have broken :(
 
 ### Trail - $4
 
-### Cosmetics that will remain **completely** personal (no public release) will cost you $2 more, because I would rather release all the cosmetics for everyone to use.
+### SpinPro Saber - $2
+
+### Cosmetics that will remain **completely** personal (no public release), with exception of the SpinPro sabers (those will still be put on the github for easy downloads, but those do not get the extra cost), will cost you $2 more, because I would rather release all the cosmetics for everyone to use.
 
 
 ----
@@ -51,3 +53,6 @@ This saber was a patreon reward for someone:
 
 And this was the first commission I've done through this page, it's a lego brick bloq:
 ![LegoBrickBloq](https://raw.githubusercontent.com/RedBrumbler/BMBFCustomSabers/master/NoteCubes/RedBrumbler's%20NoteCubes/LegoBrickBloq.png)
+
+SpinPro sabers are sabers with a rotating name on the circle around them, you can see the one with my name in this image:
+![RedBrumblerSpinPro](https://raw.githubusercontent.com/RedBrumbler/BMBFCustomSabers/master/Sabers/Redbrumbler's%20sabers/SpinProSabers/SpinProSaber.jpg)
