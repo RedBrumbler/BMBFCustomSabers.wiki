@@ -29,7 +29,7 @@
 - Model program of your choice (I prefer fusion360)
 - UnityAssetBundleExtractor [(UABE)](https://mega.nz/#!ScgiWYRJ!5b_9g2B4eOZaAA3JAV2htVRamNYuxQLrWyMbSXv-k1o)
   *NOT my program, be careful when downloading programs from the internet!* Source: [here](https://7daystodie.com/forums/showthread.php?22675-Unity-Assets-Bundle-Extractor)
-- The [Guide Files.zip](https://github.com/RedBrumbler/BMBFCustomSabers/raw/master/Guidefiles/Guide%20files%20Saber.zip) Contains an .stl SaberTemplate, .obj SaberTemplate and a configured beatonmod.json
+- The [Guide Files.zip](https://github.com/RedBrumbler/BMBFCustomSabers/raw/master/Guidefiles/Guide%20files%20Saber.zip) Contains an .stl SaberTemplate, .obj SaberTemplate and a configured bmbfmod.json
 
 # Get Your Saber Model
 
