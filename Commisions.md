@@ -30,7 +30,7 @@ Unfortunately platforms on quest have broken :(
 
 
 ----
-PC model conversions are a special case, if you can provide me with the models from the original creator with their consent that it can be converted, I'll give you a **25% discount**, provided I do not have to edit the model too much (have to split it manually, or need to combine too many small models into 1)
+PC model conversions are a special case, if you can provide me with the models from the original creator with their consent that it can be converted, it'll only cost you $5, provided I do not have to edit the model too much (have to split it manually, or need to combine too many small models into 1)
 
 Be aware that textures are not currently possible on the quest version of beat saber, so **Sabers** are almost always just the 3 different types of material.
 
