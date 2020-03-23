@@ -2,6 +2,8 @@
 
 [Useful Links](https://github.com/RedBrumbler/BMBFCustomSabers/wiki/Useful-Links)
 
+[Devx Unity Unpacker interface rundown](https://github.com/RedBrumbler/BMBFCustomSabers/wiki/DevXUnity-unpacker)
+
 [Latest Beat Saber Changes](https://github.com/RedBrumbler/BMBFCustomSabers/wiki/Latest-Beat-Saber-Changes)
 
 [Saber Guide](https://github.com/RedBrumbler/BMBFCustomSabers/wiki/Saber-Guide)
