@@ -1,5 +1,5 @@
 
-This guide is about some of the things you can do with devx to discover more assets to change about the game!
+This guide is about some of the things you can do with devx to discover more assets to change about the game (this is for more advanced users)!
 
 [DevX download page](https://www.devxdevelopment.com/Download)
 
