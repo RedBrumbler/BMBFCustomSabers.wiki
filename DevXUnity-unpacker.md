@@ -31,3 +31,8 @@ In the inspector on the right is where it gets interesting for Asset mods, this 
 
 ![Inspector Saber](https://raw.githubusercontent.com/RedBrumbler/BMBFCustomSabers/master/Guidefiles/DevX/SaberGameObjectInspector.PNG)
  
+The last thing I want to talk about is the search menu that can be reached by clicking the `Search form...` button. In this menu you can filter the entire apk for certain type/name/ID assets. the Name and ID fields are self-explanatory, but the Type field is called `Asset class name` and is a drop down menu. This menu allows you to filter on different types of assets, like Meshes, Textures or even MonoBehaviours(scripts)
+
+![search form](https://raw.githubusercontent.com/RedBrumbler/BMBFCustomSabers/master/Guidefiles/DevX/Search%20form.PNG)
+
+This concludes the basic rundown of the devx interface and it's most essential parts, happy modding!
