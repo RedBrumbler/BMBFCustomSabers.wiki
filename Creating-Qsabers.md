@@ -75,7 +75,7 @@ After this you should have a completed qsaber! Now you can either upload directl
   "description": [
     "Mod Description"
   ],
-  "gameVersion": "1.4.2",
+  "gameVersion": "1.8.0",
   "platform": "Quest",
   "id": "ModID",
   "name": "Mod name",
