@@ -1,5 +1,7 @@
 # RedBrumbler's Guide to creating Qsabers for beat saber on quest
 
+![RedBrumblerBanner](https://raw.githubusercontent.com/RedBrumbler/BMBFCustomSabers/master/Guidefiles/RedBrumblerBanner.png)
+
 Hey! it's RedBrumbler back at it again with another tutorial for beat saber sabers. This time it's about making Sabers for the QuestSaber mod that rugtveit is working on.
 
 First off you will want to download the following unity project, as well as the unity editor for Unity version  2019.3.2f1, when installing unity, MAKE SURE that you add android platform build support, otherwise you will not be able to make sabers for the quest.
