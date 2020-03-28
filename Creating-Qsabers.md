@@ -7,46 +7,46 @@ Hey! it's RedBrumbler back at it again with another tutorial for beat saber sabe
 First off you will want to download the following unity project, as well as the unity editor for Unity version  2019.3.2f1, when installing unity, MAKE SURE that you add android platform build support, otherwise you will not be able to make sabers for the quest.
 
 ### Useful files:
-- [Unity project](Link to be added later)
+- [Unity project](https://github.com/RedBrumbler/BMBFCustomSabers/raw/master/Guidefiles/QuestSaber/QuestSaberProject.zip)
 - [Unity 2019.3.2f1](https://unity3d.com/get-unity/download?thank-you=update&download_nid=63532&os=Win) (Windows)
 - [Unity 2019.3.2f1](https://unity3d.com/get-unity/download?thank-you=update&download_nid=63532&os=Mac) (Mac)
 
 <!-- todo add Images -->
 To start you want to open the downloaded Unity project by clicking the QuestSaber file in the project folder:
 
-![QuestsaberFile]()
+![QuestsaberFile](https://raw.githubusercontent.com/RedBrumbler/BMBFCustomSabers/master/Guidefiles/QuestSaber/QuestSaberFile.PNG)
 
 After the project is loaded you will want to import your saber model into the project, by dragging it down into the assets folder.
 
-![DragSaberIntoAssets]()
+![DragSaberIntoAssets](https://raw.githubusercontent.com/RedBrumbler/BMBFCustomSabers/master/Guidefiles/QuestSaber/DragSaberIntoAssets.PNG)
 
-Now that your saber is inside the project, you can drag it into the scene hierarchy on the left, and make sure it is parented to the gameObject called "LeftSaber".
+Now that your saber is inside the project, you can drag it into the scene hierarchy on the left, and make sure it is parented to the gameObject called "LeftSaberMesh".
 
-![DragSaberIntoObject]()
+![DragSaberIntoObject](https://raw.githubusercontent.com/RedBrumbler/BMBFCustomSabers/master/Guidefiles/QuestSaber/DragSaberIntoObject.PNG)
 
 Now this is where the fun begins. You'll now want to line up the saber to the provided template to get a correct alignment in the game. the cutting edge so to speak of the saber is facing downwards, and the saber's handle is clearly shown.
 
-![SaberAlignedInScene]()
+![SaberAlignedInScene](https://raw.githubusercontent.com/RedBrumbler/BMBFCustomSabers/master/Guidefiles/QuestSaber/SaberAlignedInScene.PNG)
 
 Once you have the saber aligned you can start applying the materials to it (or do it the other way around, this really is not that important), to get the saber to do custom colors you'll have to use the provided shaders in the project, but you are of course welcome to use any other shaders.
 
-![SaberWithMaterials]()
+![SaberWithMaterials](https://raw.githubusercontent.com/RedBrumbler/BMBFCustomSabers/master/Guidefiles/QuestSaber/SaberWithMaterials.PNG)
 
-now that your left saber is aligned and has the materials applied, you're ready to make your right saber. If you want the same saber twice then you can just copy the saber, and flip it to make it the blue saber, and then move it under the gameObject in the scene to be under "RightSaber". If your saber is not symmetrical you will have to open it in a model program to mirror the model to make it look it's best.
+now that your left saber is aligned and has the materials applied, you're ready to make your right saber. If you want the same saber twice then you can just copy the saber, and then move it in the scene to be under "RightSaberMesh". If your saber is not symmetrical you will have to open it in a model program to mirror the model to make it look it's best.
 
-![MoveBlueSaber]()
+![MoveBlueSaber](https://raw.githubusercontent.com/RedBrumbler/BMBFCustomSabers/master/Guidefiles/QuestSaber/MoveBlueSaber.PNG)
 
-Now that your Blue saber is in the scene, you want to click back to "LeftSaber" and head to the inspector on the right, and in the top left of the inspector toggle the active state of the red saber. This way we have a clear view of the blue (Right) saber. 
+Now that your Blue saber is in the scene, you want to click back to "LeftSaberMesh" and head to the inspector on the right, and in the top left of the inspector toggle the active state of the red saber. This way we have a clear view of the blue (Right) saber. 
 
-![DisableLeftSaber]()
+![DisableLeftSaber](https://raw.githubusercontent.com/RedBrumbler/BMBFCustomSabers/master/Guidefiles/QuestSaber/DisableLeftSaber.PNG)
 
 Now that we can see this saber so well, we can give the parts of this saber we initially gave the red shader materials, the blue version of these to make sure the saber will color along correctly to the games set colors. Again, you can use any shaders here instead.
 
-![MakeSaberBlue]()
+![MakeSaberBlue](https://raw.githubusercontent.com/RedBrumbler/BMBFCustomSabers/master/Guidefiles/QuestSaber/MakeSaberBlue.PNG)
 
-Now that we have set the sabers on their positions, it's time to re-enable the "LeftSaber" gameObject, and disable the Template gameObjects. so click on "LeftSaber" and find that same tick box again, and toggle it back on. Do the same thing for both the templates but instead of toggling on you'll toggle them off here.
+Now that we have set the sabers on their positions, it's time to re-enable the "LeftSaber" gameObject, and disable the mesh renderers on "LeftSaberMesh" and "RightSaberMesh". so click on "LeftSaber" and find that same tick box again, and toggle it back on. For "LeftSaberMesh" and "RightSaberMesh" find the Mesh Renderer in about the middle of the Inspector and toggle it.
 
-![ShowFinishedHierarchy]()
+![ShowFinishedHierarchy](https://raw.githubusercontent.com/RedBrumbler/BMBFCustomSabers/master/Guidefiles/QuestSaber/ShowFinishedhierarchy.PNG)
 
 With our Sabers correctly configured we can go on to exporting the Saber as a QuestSaber. Up until this point the process has been very similiar to making pc sabers, but this is where the difference is. for quest there are some special settings that need to be configured so that the saber will not cause any issues when loaded into beat saber. These settings are as follows:
 
@@ -57,33 +57,7 @@ With our Sabers correctly configured we can go on to exporting the Saber as a Qu
 
 Now that these settings have been taken care of, you can head to Window -> QuestSaber exporter and fill out your info, and export the Qsaber!
 
-![FilloutQsaberForm]()
+![FilloutQsaberForm](https://raw.githubusercontent.com/RedBrumbler/BMBFCustomSabers/master/Guidefiles/QuestSaber/FillOutQsaberForm.PNG)
 
+Store the qsaber in a place that suits you, and when you save the qsaber you can also export a bmbfmod.json with the second button to turn the qsaber into a bmbf compatible saber! just zip the qsaber with the bmbfmod.json that the unity project generated and you should be fine
 After this you should have a completed qsaber! Now you can either upload directly to modelsaber or turn it into a filecopy mod with the following json text:
-
-```json
-{
-  "coverImageFilename": "Cover.png",
-  "icon": "Cover.png",
-  "components": [
-    {
-      "Type": "FileCopyMod",
-	  "SourceFileName": "SaberName.qsaber",
-      "TargetRootedPathAndFileName": "/sdcard/Android/data/com.beatgames.beatsaber/files/sabers/testSaber.qsaber"
-    }
-  ],
-  "version": "1.0.0",
-  "links": {},
-  "description": [
-    "Mod Description"
-  ],
-  "gameVersion": "1.8.0",
-  "platform": "Quest",
-  "id": "ModID",
-  "name": "Mod name",
-  "author": "yourname",
-  "category": "Saber"
-}
-```
-
-just make sure to change SaberName.qsaber to whatever your qsaber is named! (and don't forget the other fields)
