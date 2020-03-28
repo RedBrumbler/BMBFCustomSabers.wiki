@@ -6,7 +6,7 @@ Hey! it's RedBrumbler back at it again with another tutorial for beat saber sabe
 
 First off you will want to download the following unity project, as well as the unity editor for Unity version  2019.3.2f1, when installing unity, MAKE SURE that you add android platform build support, otherwise you will not be able to make sabers for the quest.
 
-### Useful files:
+### Needed files:
 - [Unity project](https://github.com/RedBrumbler/BMBFCustomSabers/raw/master/Guidefiles/QuestSaber/QuestSaberProject.zip)
 - [Unity 2019.3.2f1](https://unity3d.com/get-unity/download?thank-you=update&download_nid=63532&os=Win) (Windows)
 - [Unity 2019.3.2f1](https://unity3d.com/get-unity/download?thank-you=update&download_nid=63532&os=Mac) (Mac)
