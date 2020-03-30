@@ -24,11 +24,14 @@
 
 # Required Programs and Files for Making a Saber:
 
-- Unity version [2018.3.10f1](https://unity3d.com/get-unity/download?thank-you=update&download_nid=61246&os=Win)(any lower or higher and BeatSaber will crash)
+- Unity version [2018.3.10f1](https://unity3d.com/get-unity/download?thank-you=update&download_nid=61246&os=Win) for any beat saber version before 1.8 (any lower or higher and BeatSaber will crash) 
+- Unity version [2019.3.2f1](https://unity3d.com/get-unity/download?thank-you=update&download_nid=63532&os=Win) (Windows)
+- Unity version [2019.3.2f1](https://unity3d.com/get-unity/download?thank-you=update&download_nid=63532&os=Mac) (Mac)
+
 - This [unity project](https://bs.assistant.moe/Sabers/resources/CustomSaberUnityProject.zip). Source: [here](https://bs.assistant.moe/Sabers/)
 - Model program of your choice (I prefer fusion360)
-- UnityAssetBundleExtractor [(UABE)](https://mega.nz/#!ScgiWYRJ!5b_9g2B4eOZaAA3JAV2htVRamNYuxQLrWyMbSXv-k1o)
-  *NOT my program, be careful when downloading programs from the internet!* Source: [here](https://7daystodie.com/forums/showthread.php?22675-Unity-Assets-Bundle-Extractor)
+- UnityAssetBundleExtractor [(UABE)](https://github.com/DerPopo/UABE/releases) <!---(https://mega.nz/#!ScgiWYRJ!5b_9g2B4eOZaAA3JAV2htVRamNYuxQLrWyMbSXv-k1o)-->
+  *NOT my program, be careful when downloading programs from the internet!* <!---Source: [here](https://7daystodie.com/forums/showthread.php?22675-Unity-Assets-Bundle-Extractor)-->
 - The [Guide Files.zip](https://github.com/RedBrumbler/BMBFCustomSabers/raw/master/Guidefiles/Guide%20files%20Saber.zip) Contains an .stl SaberTemplate, .obj SaberTemplate and a configured bmbfmod.json
 
 # Get Your Saber Model
