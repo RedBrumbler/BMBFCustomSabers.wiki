@@ -59,5 +59,5 @@ Now that these settings have been taken care of, you can head to Window -> Quest
 
 ![FilloutQsaberForm](https://raw.githubusercontent.com/RedBrumbler/BMBFCustomSabers/master/Guidefiles/QuestSaber/FillOutQsaberForm.PNG)
 
-Store the qsaber in a place that suits you, and when you save the qsaber you can also export a bmbfmod.json with the second button to turn the qsaber into a bmbf compatible saber! just zip the qsaber with the bmbfmod.json that the unity project generated and you should be fine
+Store the qsaber in a place that suits you, and when you save the qsaber you can also export a bmbfmod.json with the second button to turn the qsaber into a bmbf compatible saber! just zip the qsaber with the bmbfmod.json that the unity project generated and you should be fine. alternatively you can also directly export a mod zip with the 3rd button in the gui, just press it, and save your zip! This zip should be ready to upload to bmbf and use with the QuestSaber mod.
 After this you should have a completed qsaber! Now you can either upload directly to modelsaber or turn it into a filecopy mod with the following json text:
