@@ -55,7 +55,7 @@ With our Sabers correctly configured we can go on to exporting the Saber as a Qu
 - In the same menu disable Auto Graphics API
 - Again in the same place, adjust the XR settings to have Virtual Reality supported, and set Stereo Rendering Mode to single pass.
 
-Now that these settings have been taken care of, you can head to Window -> QuestSaber exporter and fill out your info, and export the Qsaber!
+Now that these settings have been taken care of, you can head to Tools -> QuestSaber exporter and fill out your info, and export the Qsaber!
 
 ![FilloutQsaberForm](https://raw.githubusercontent.com/RedBrumbler/BMBFCustomSabers/master/Guidefiles/QuestSaber/FillOutQsaberForm.PNG)
 
