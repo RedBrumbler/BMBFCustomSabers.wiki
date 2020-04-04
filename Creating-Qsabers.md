@@ -16,7 +16,7 @@ To start you want to open the downloaded Unity project by clicking the QuestSabe
 
 ![QuestsaberFile](https://raw.githubusercontent.com/RedBrumbler/BMBFCustomSabers/master/Guidefiles/QuestSaber/QuestSaberFile.PNG)
 
-After the project is loaded you will want to import your saber model into the project, by dragging it down into the assets folder.
+After the project is loaded you will want to import your saber model into the project (this of course means you'll have to either download a model or make one!), by dragging it down into the assets folder.
 
 ![DragSaberIntoAssets](https://raw.githubusercontent.com/RedBrumbler/BMBFCustomSabers/master/Guidefiles/QuestSaber/DragSaberIntoAssets.PNG)
 
