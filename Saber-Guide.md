@@ -90,7 +90,7 @@ Converting Your Objects to a Mod:
 ====== 
 After getting your .obj files, you’ll be able to make them into a mod compatible with Beat Saber for Quest
 
-You’ll start by installing unity version 2018.3.10f1 and opening the unity project that you have downloaded (see required files). It might say you opened it with the wrong unity version but that is okay since it should port over fine since we’re only using the project for reference and to make sure that the sabers are the correct size.
+You’ll start by installing unity version 2019.3.2f1 and opening the unity project that you have downloaded (see required files). It might say you opened it with the wrong unity version but that is okay since it should port over fine since we’re only using the project for reference and to make sure that the sabers are the correct size.
 
 
 Open the unity project by double clicking on sabers.unity
@@ -100,6 +100,10 @@ Open the unity project by double clicking on sabers.unity
 Move in the separate .obj files
 
 ![alt text](https://github.com/RedBrumbler/BMBFCustomSabers/blob/master/Guidefiles/modfiles2.png)
+
+Now make sure to check this box on the right when you have your models highlighted
+
+![Boixhighlight](https://cdn.discordapp.com/attachments/599705057491025924/694395855997763594/unknown.png)
 
 To check if they are oriented correctly, move them into the left field
 
