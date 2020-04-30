@@ -66,4 +66,6 @@ Alternatively you can also directly export a mod zip with the 3rd button in the 
 
 Recently Me and Brinch (sorry brinch but I guess it was mostly me) have made a shader pack to make materials. Once you're more comfortable with making sabers you can use these to spice them up and make some awesome sabers! The pack can be downloaded [When you Click this text](https://github.com/RedBrumbler/BMBFCustomSabers/raw/master/Guidefiles/QuestSaber/Qsaber%20Server%20Shader%20Pack.unitypackage)
 
+![ShaderpackGif](https://github.com/RedBrumbler/BMBFCustomSabers/raw/master/Guidefiles/QuestSaber/ShaderPack.gif)
+
 You just have to drag it into your unity project and unpack it, and you should be able to find the shaders when making materials under Qsaber server. Happy Sabering!
