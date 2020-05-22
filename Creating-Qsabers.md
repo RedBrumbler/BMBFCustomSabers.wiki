@@ -28,7 +28,7 @@ Now this is where the fun begins. You'll now want to line up the saber to the pr
 
 ![SaberAlignedInScene](https://raw.githubusercontent.com/RedBrumbler/BMBFCustomSabers/master/Guidefiles/QuestSaber/SaberAlignedInScene.PNG)
 
-Once you have the saber aligned you can start applying the materials to it (or do it the other way around, this really is not that important), to get the saber to do custom colors you can use the provided shaders in the project, but you are of course welcome to use any other shaders.
+Once you have the saber aligned you can start applying the materials to it (or do it the other way around, this really is not that important), to get the saber to do custom colors you can use the provided shaders in the project, but you are of course welcome to use any other shaders, like the ones from [My shader pack!](#Qsaber-Server-Shader-Pack)
 
 ![SaberWithMaterials](https://raw.githubusercontent.com/RedBrumbler/BMBFCustomSabers/master/Guidefiles/QuestSaber/SaberWithMaterials.PNG)
 
@@ -62,7 +62,7 @@ Now that these settings have been taken care of, you can head to Tools -> QuestS
 Store the qsaber in a place that suits you, and when you save the qsaber you can also export a bmbfmod.json with the second button to turn the qsaber into a bmbf compatible saber! just zip the qsaber with the bmbfmod.json that the unity project generated and you should be fine.
 Alternatively you can also directly export a mod zip with the 3rd button in the gui, just press it, and save your zip! This zip should be ready to upload to bmbf and use with the QuestSaber mod.
 
-## Qsaber Server Shader Pack
+# Qsaber Server Shader Pack
 
 Recently Me and Brinch (sorry brinch but I guess it was mostly me) have made a shader pack to make materials. Once you're more comfortable with making sabers you can use these to spice them up and make some awesome sabers! The pack can be downloaded [When you Click this text](https://github.com/RedBrumbler/BMBFCustomSabers/raw/master/Guidefiles/QuestSaber/Qsaber%20Server%20Shader%20Pack.unitypackage)
 
