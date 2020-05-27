@@ -30,6 +30,8 @@ Now this is where the fun begins. You'll now want to line up the saber to the pr
 
 Once you have the saber aligned you can start applying the materials to it (or do it the other way around, this really is not that important), to get the saber to do custom colors you can use the provided shaders in the project, but you are of course welcome to use any other shaders, like the ones from [My shader pack!](#Qsaber-Server-Shader-Pack)
 
+if you want to learn more about materials and are completely lost as to what they are, I recommend watching [Unity's own material explanation video](https://youtu.be/IFlXvDZezBQ)
+
 ![SaberWithMaterials](https://raw.githubusercontent.com/RedBrumbler/BMBFCustomSabers/master/Guidefiles/QuestSaber/SaberWithMaterials.PNG)
 
 now that your left saber is aligned and has the materials applied, you're ready to make your right saber. If you want the same saber twice then you can just copy the saber, and then move it in the scene to be under "RightSaberMesh". If your saber is not symmetrical you will have to open it in a model program to mirror the model to make it look it's best.
