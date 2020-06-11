@@ -8,6 +8,8 @@
 
 [Saber Guide](https://github.com/RedBrumbler/BMBFCustomSabers/wiki/Saber-Guide)
 
+[Quest Saber Guide](https://github.com/RedBrumbler/BMBFCustomSabers/wiki/Creating-Qsabers)
+
 [Beat Saber Logo Guide](https://github.com/RedBrumbler/BMBFCustomSabers/wiki/Beat-Saber-Logo-Guide)
 
 [Platform Guide](https://github.com/RedBrumbler/BMBFCustomSabers/wiki/Platform-Guide)
