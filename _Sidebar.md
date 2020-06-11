@@ -6,9 +6,9 @@
 
 [Latest Beat Saber Changes](https://github.com/RedBrumbler/BMBFCustomSabers/wiki/Latest-Beat-Saber-Changes)
 
-[Saber Guide](https://github.com/RedBrumbler/BMBFCustomSabers/wiki/Saber-Guide)
+[Asset Saber Guide](https://github.com/RedBrumbler/BMBFCustomSabers/wiki/Saber-Guide)
 
-[Quest Saber Guide](https://github.com/RedBrumbler/BMBFCustomSabers/wiki/Creating-Qsabers)
+[Quest Saber Guide (pc-like sabers)](https://github.com/RedBrumbler/BMBFCustomSabers/wiki/Creating-Qsabers)
 
 [Beat Saber Logo Guide](https://github.com/RedBrumbler/BMBFCustomSabers/wiki/Beat-Saber-Logo-Guide)
 
