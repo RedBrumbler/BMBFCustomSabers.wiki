@@ -1,8 +1,8 @@
 [Click here to go back to home](https://github.com/RedBrumbler/BMBFCustomSabers/wiki)
 
-# Currently Commissions are closed due to me having to port a lot of sabers to qsaber and having a lot of homework, sorry!
+# Commissions are open again!
 
-Welcome to the comissions page, I will be using this to run my comissions as that way I can easily explain it all and at the same time it's in an easy-to-reach place. So to start, you probably did not know yet that I will be accepting commisions going forward. I would like to do them to earn some money and at the same time provide a way for the community to get the sabers or other cosmetics they want.
+Welcome to the comissions page, This is where you can get all the most up to date information on my comissions and such! For any questions feel free to reach out to my discord @RedBrumbler#6295
 
 ![my logo](https://raw.githubusercontent.com/RedBrumbler/BMBFCustomSabers/master/Guidefiles/RedBrumblerBanner.png)
 
@@ -12,15 +12,26 @@ Prices
 
 Avatars are not possible for the quest beat saber version as the quest is not powerful enough to render a second view and the polygons an avatar would have.
 
+Platforms on quest are also not possible
+
 Prices are in USD
 
-### Saber - $10
+### Sabers
+For a simple saber the base price is $8 (ex. Plunger, pencil sabers), for a more complex saber the base price is $10 (ex. Doom Crucibles or SteamPunk Saber) and the decision if something is simple or complex is of my own insight. If you want an extra trail that does not already exist I'll charge $1 on top of the saber, and if you want intricate animations that's more than just a spinny name, I'll charge $3 more. This breaks down to:
+
+**Base prices:**
+
+Simple saber  - $8
+
+Complex saber - $10
+
+**Extras:**
+
+Trail         + $1
+
+Animations    + $3
 
 ### NoteBloq - $8
-
-### ~~Platform - $8~~ 
-
-Unfortunately platforms on quest have broken :(
 
 ### MenuTitle - $5
 
@@ -32,29 +43,30 @@ Unfortunately platforms on quest have broken :(
 
 
 ----
-PC model conversions are a special case, if you can provide me with the models from the original creator with their consent that it can be converted, it'll only cost you $5, provided I do not have to edit the model too much (have to split it manually, or need to combine too many small models into 1)
+PC model conversions are a special case, if you can provide me with the models from the original creator with their consent that it can be converted, it'll only cost you $5.
 
-Be aware that textures are not currently possible on the quest version of beat saber, so **Sabers** are almost always just the 3 different types of material.
-
-**NoteBloqs** are always just the main material.
-
-~~**Platforms** only have 2 materials, and are **only** the thing you stand on, **not the entire stage!**~~
+Be aware that for **NoteBloqs** there's really only 1 material and we can't change that out at the moment.
 
 The **MenuTitle** is just a top and bottom image (blue and red).
 
 And lastly a **Trail** is generally best made with a grayscale image, but can be made with a fully RGB image although that will make the image used tinted in the color of your sabers (so if you have a red saber the image will be tinted red)
 
+Animated trails are currently not possible for quest.
+
 ----
-I accept payment through paypal, [click here](https://paypal.me/RedBrumblerOfficial?locale.x=nl_NL) to be taken there. Contact me on **discord @RedBrumbler#6295** so we can discuss the comission, make sure you already have a general idea of what you want! I take **50% upfront** and the rest after completion.
+I accept payment through paypal, [click here](https://paypal.me/RedBrumblerOfficial?locale.x=nl_NL) to be taken there. Contact me on **discord @RedBrumbler#6295** so we can discuss the comission, make sure you already have a general idea of what you want! I take **50% upfront** and the rest after completion, but you'll only get the files when I've received the full payment!
 
 Previous Work
 ======
 
-This saber was a patreon reward for someone:
-![RoseQuartzSaber](https://raw.githubusercontent.com/RedBrumbler/BMBFCustomSabers/master/Sabers/Redbrumbler's%20sabers/SaberImages(Look%20here%20to%20see%20what%20they%20look%20like)/RoseQuartzSaber.jpg)
+The **Doom Crucibles** have a nice startup animation!
+![DoomCrucibles](https://raw.githubusercontent.com/RedBrumbler/BMBFCustomSabers/master/Guidefiles/crucibles.gif)
 
-And this was the first commission I've done through this page, it's a lego brick bloq:
-![LegoBrickBloq](https://raw.githubusercontent.com/RedBrumbler/BMBFCustomSabers/master/NoteCubes/RedBrumbler's%20NoteCubes/LegoBrickBloq.png)
+**Minecraft Sabers** were just missing on quest so I made those too, I can do lots with materials!
+![MinecraftSaber](https://raw.githubusercontent.com/RedBrumbler/BMBFCustomSabers/master/Guidefiles/MinecraftEnchantedSwords.gif)
+
+Flashiness is no problem either with these **Shiny Rod** sabers based on the anime "little witch academia"
+![ShinyRod](https://raw.githubusercontent.com/RedBrumbler/BMBFCustomSabers/master/Guidefiles/Shiny_Rod.gif)
 
 SpinPro sabers are sabers with a rotating name on the circle around them, you can see the one with my name in this image:
 ![RedBrumblerSpinPro](https://raw.githubusercontent.com/RedBrumbler/BMBFCustomSabers/master/Sabers/Redbrumbler's%20sabers/SpinProSabers/SpinProSaber.jpg)
