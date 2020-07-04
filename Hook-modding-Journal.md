@@ -9,6 +9,8 @@ MAKE_HOOK_OFFSETLESS(RawScore, void, Il2CppObject* noteCutInfo, int* beforeCutRa
     Accuracy_RawScore(noteCutInfo, beforeCutRawScore, afterCutRawScore, cutDistanceRawScore);
 }
 ```
+A good practice for the function name parameter is to use the convention namespace_class_method. if there is no namespace just use class_method. This will make your code easier to read for others and also easier to understand and call those methods.
+
 by default hooking a method makes the code not run that it originally would have run, so it's needed to if you hook a method to also add the original method into your defined code, that way it will still actually run (don't worry this will not create a loop of it constantly calling the hook), that's why you see the `RawScore` added there after making the hook.
 
 ***
@@ -48,5 +50,7 @@ The setup and the load methods need to be prefixed with `extern "C"` so that the
 After setting up all the hooks with MAKE_HOOK_OFFSETLESS you need to then actually install those hooks. this is done in the load method after a call to `il2cpp_functions::Init();`. After the call to this method you want to call `INSTALL_HOOK_OFFSETLESS` for all the hooks you made, and use the following way of calling it:
 
 ```
-INSTALL_HOOK_OFFSETLESS(function name, il2cpp_utils::FindMethodUnsafe("", er", 4));
+INSTALL_HOOK_OFFSETLESS(function name, il2cpp_utils::FindMethodUnsafe(namespace, class, method, number of parameters the method has));
 ```
+
+if the method has no namespace just put in an empty string there: `""`
