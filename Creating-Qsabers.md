@@ -12,7 +12,7 @@ First off you will want to download the following unity project, as well as the 
 - [Unity 2019.3.2f1](https://unity3d.com/get-unity/download?thank-you=update&download_nid=63532&os=Mac) (Mac)
 
 <!-- todo add Images -->
-To start you want to open the downloaded Unity project by unzipping the file and clicking the QuestSaber file in the project/assets folder:
+To start you want to open the downloaded Unity project by **unzipping** the file and clicking the QuestSaber file in the project/assets folder:
 
 ![QuestsaberFile](https://raw.githubusercontent.com/RedBrumbler/BMBFCustomSabers/master/Guidefiles/QuestSaber/QuestSaberFile.PNG)
 
