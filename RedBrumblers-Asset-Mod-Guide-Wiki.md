@@ -33,4 +33,6 @@ If you are here to make a Platform mod, go to the [Platform Guide](https://githu
 
 add mods to sidequest
 ------
-I have a guide on how to add your mods to SideQuest. It can be found at the [Add Your Mod To SideQuest](https://github.com/RedBrumbler/BMBFCustomSabers/wiki/Add-Your-Mod-To-SideQuest) page.
+THIS IS NO LONGER SUPPORTED
+
+~~I have a guide on how to add your mods to SideQuest. It can be found at the [Add Your Mod To SideQuest](https://github.com/RedBrumbler/BMBFCustomSabers/wiki/Add-Your-Mod-To-SideQuest) page.~~
