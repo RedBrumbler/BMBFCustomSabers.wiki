@@ -99,8 +99,6 @@ Once looking at the assets within SaberLogo2.assets, you'll want to Export them 
 
 Now that you have your raw .dat files, you'll only need to add the LogoE.dat (required!) and BMBFmod.json
 
-![Image!](https://github.com/RedBrumbler/BMBFCustomSabers/blob/master/Guidefiles/GuideFiles%20BeatSaberLogo/add%20BMBFmod%20and%20LogoE.PNG)
-
 You'll have to add your own info to the bottom of the BMBFmod.json, this is how it should look when you download it:
 
 ```
